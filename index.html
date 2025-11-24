@@ -1,0 +1,315 @@
+<!--Referencias
+SPA : https://youtu.be/D9avX-jtIPM?si=QGK3AQy7wyqmsiqM
+No lo vi todo, solo la parte para los cambios de pantalla, navegacion,etc: https://youtu.be/iWOYAxlnaww?si=S0GqVj_Z5OWNdCfe
+-->
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creación de Mundos - Narrativa y Worldbuilding</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-container">
+        <div class="logo">
+          <img
+            src="recursos/Star Explosion - Omega Carpet.jpeg"
+            alt="Logo Creación de Mundos"
+          />
+          <h1>Creación de Mundos</h1>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle">
+         <i>✨</i>
+        </button>
+
+        <nav class="menu" id="mainMenu">
+          <a href="#" class="nav-link active" data-section="inicio">Inicio</a>
+          <a href="#" class="nav-link" data-section="tutoriales">Tutoriales</a>
+          <a href="#" class="nav-link" data-section="proyecto">Proyecto</a>
+          <a href="#" class="nav-link" data-section="contacto">Contacto</a>
+        </nav>
+
+        <div class="busqueda">
+          <form id="searchForm">
+            <input type="text" placeholder="Buscar..." id="searchInput" />
+            <button type="submit">🔍</button>
+          </form>
+        </div>
+
+        <div class="cambio_pantalla">
+          <button type="button" id="lightMode">☀️</button>
+          <button type="button" id="darkMode">🌙</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Sección Inicio -->
+      <section id="inicio" class="seccion activa">
+        <div class="hero">
+          <h2>Bienvenido a la Creación de Mundos</h2>
+          <p>
+            Descubre las bases para construir narrativas inmersivas y mundos
+            fantásticos que cautivarán a tu audiencia.
+          </p>
+        </div>
+
+        <div class="info">
+          <h2>¿Qué es la creación de mundos?</h2>
+          <p>
+            La creación de mundos (worldbuilding) es el proceso de construir un
+            universo imaginario, con sus propias reglas, historia, geografía y
+            cultura. Es fundamental para la narrativa en literatura, cine,
+            videojuegos y role-playing.
+          </p>
+
+          <div class="servicios-grid">
+            <div class="servicio-card">
+              <div class="servicio-imagen">
+                <img
+                  src="recursos/conejo.jpg"
+                  alt="Desarrollo de Lore"
+                />
+              </div>
+              <h3>Desarrollo de Lore</h3>
+              <p>
+                Creamos historias profundas y mitologías que dan vida a tu
+                mundo.
+              </p>
+            </div>
+
+            <div class="servicio-card">
+              <div class="servicio-imagen">
+                <img src="recursos/mapa.jpeg" alt="Diseño de Mapas" />
+              </div>
+              <h3>Diseño de Mapas</h3>
+              <p>
+                Desarrollamos geografías detalladas que sirven como base para
+                tus historias.
+              </p>
+            </div>
+
+            <div class="servicio-card">
+              <div class="servicio-imagen">
+                <img
+                  src="recursos/cultura.jpeg"
+                  alt="Culturas y Sociedades"
+                />
+              </div>
+              <h3>Culturas y Sociedades</h3>
+              <p>
+                Diseñamos culturas únicas con sus propias tradiciones y
+                estructuras sociales.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección Servicios -->
+      <section id="tutoriales" class="seccion">
+        <h2>Tutoriales</h2>
+        <p>
+          Ofrecemos tutoriales web para ayudarte en la creación de
+          tu mundo:
+        </p>
+
+        <div class="servicios-grid">
+          <div class="servicio-card">
+            <div class="servicio-imagen">
+              <img
+                src="recursos/Dungeon Meshi Golem.jpg"
+                alt="Bestiario y Criaturas"
+              />
+            </div>
+            <h3>Bestiario y Criaturas</h3>
+            <p>
+              Diseñamos fauna única y criaturas fantásticas que habitan tu
+              mundo.
+            </p>
+            <a href="#" class="btn">Más información</a>
+          </div>
+
+          <div class="servicio-card">
+            <div class="servicio-imagen">
+              <img src="recursos/lengua.jpg" alt="Lenguajes Conlang" />
+            </div>
+            <h3>Lenguajes Conlang</h3>
+            <p>
+              Creamos idiomas completos con gramática y vocabulario para tus
+              culturas.
+            </p>
+            <a href="#" class="btn">Más información</a>
+          </div>
+
+          <div class="servicio-card">
+            <div class="servicio-imagen">
+              <img
+                src="recursos/ciudad.jpg"
+                alt="Arquitectura y Ciudades"
+              />
+            </div>
+            <h3>Arquitectura y Ciudades</h3>
+            <p>
+              Diseñamos asentamientos y estructuras que reflejan la cultura de
+              tus pueblos.
+            </p>
+            <a href="#" class="btn">Más información</a>
+          </div>
+
+          <div class="servicio-card">
+            <div class="servicio-imagen">
+              <img src="recursos/magia.jpg" alt="Sistemas Mágicos" />
+            </div>
+            <h3>Sistemas Mágicos</h3>
+            <p>Desarrollamos reglas coherentes para la magia en tu universo.</p>
+            <a href="#" class="btn">Más información</a>
+          </div>
+
+          <div class="servicio-card">
+            <div class="servicio-imagen">
+              <img
+                src="recursos/politica.jpg"
+                alt="Sistemas Políticos"
+              />
+            </div>
+            <h3>Sistemas Políticos</h3>
+            <p>Creamos estructuras de gobierno y relaciones entre facciones.</p>
+            <a href="#" class="btn">Más información</a>
+          </div>
+
+          <div class="servicio-card">
+            <div class="servicio-imagen">
+              <img src="recursos/linea.jpg" alt="Líneas de Tiempo" />
+            </div>
+            <h3>Líneas de Tiempo</h3>
+            <p>
+              Desarrollamos cronologías detalladas para la historia de tu mundo.
+            </p>
+            <a href="#" class="btn">Más información</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección Proyecto -->
+      <section id="proyecto" class="seccion">
+        <h2>Proyecto personal</h2>
+        <p>
+          Este es un mundo en desarrollo basados en dos conceptos que captaron
+          mi atencion: Solarpunk y Cyberpunk. <br />
+          Junto a un juego de palabras: City pop y Ciberpunk: City punk, hasta
+          ahora se tiene formacion basica de personajes y un poco de pasado,
+          aunque por el momento solo se mostrara lo superficial
+        </p>
+
+        <div class="servicio_dif">
+          <h3>C1TY_PUNK</h3>
+          <p>
+            En un mundo donde la era de oro del ser humano se ve amenzada por
+            los mismo de siempre: Capitalismo, unflacion e intentos de guerra,
+            aqui es donde entran nuestros vigilantes, no tienen permitido matar,
+            asi que sus armas solo son golpes de energia y esta viene de sus
+            modificaciones corporales. <br />
+            Cada uno tiene una especialidad, transporte y un pasado que les dejo
+            marcado, asi que ahora buscan mejorar el futuro para que nadie mas
+            sufra
+          </p>
+        </div>
+
+        <div class="servicios-grid">
+          <div class="servicio-card">
+            <div class="servicio-imagen">
+              <img src="recursos/inqui.jpg" alt="Aetheria" />
+            </div>
+            <h3>Inqui</h3>
+            <ul>
+              <li>Pareja de patrulla de Lil'Clown</li>
+              <li>Arma:<br />Principalmente de fuego de corto alcance</li>
+              <li>Transporte:<br />Patineta.</li>
+            </ul>
+          </div>
+
+          <div class="servicio-card">
+            <div class="servicio-imagen">
+              <img src="recursos/lbun.jpg" alt="Atlantys" />
+            </div>
+            <h3>Lil' Bunny</h3>
+            <ul>
+              <li>Pareja de patrulla de j.j</li>
+              <li>Arma:<br />Principalmente lanzas y cuchillos</li>
+              <li>Transporte:<br />Motocicleta.</li>
+            </ul>
+          </div>
+
+          <div class="servicio-card">
+            <div class="servicio-imagen">
+              <img src="recursos/ss.jpg" alt="Aetheria" />
+            </div>
+            <h3>Aetheria</h3>
+            <ul>
+              <li>Pareja de patrulla de Inqui</li>
+              <li>Arma:<br />Principalmente cuchillos y espadas.</li>
+              <li>Transporte:<br />Patines quad.</li>
+            </ul>
+          </div>
+
+          <div class="servicio-card">
+            <div class="servicio-imagen">
+              <img src="recursos/jj.jpg" alt="Khazad-Dûm" />
+            </div>
+            <h3>J.J</h3>
+            <ul>
+              <li>Pareja de patrulla de Lil'Bunny</li>
+              <li>Arma:<br />Principalmente de fuego de largo alcance</li>
+              <li>Transporte: <br />Camioneta 4x4</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección Contacto -->
+      <section id="contacto" class="seccion">
+        <h2>Contacto</h2>
+        <p>
+          ¿Tienes un proyecto en mente? ¡Contáctanos y hagamos realidad tu
+          mundo!
+        </p>
+
+        <div class="contacto-form">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="nombre">Nombre:</label>
+              <input type="text" id="nombre" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email:</label>
+              <input type="email" id="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="proyecto">Tipo de Proyecto:</label>
+              <input type="text" id="proyecto" required />
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje:</label>
+              <textarea id="mensaje" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Enviar Mensaje</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Creación de Mundos - HORA DE CREAR</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
